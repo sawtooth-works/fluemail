@@ -1,0 +1,12 @@
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Editors
+.idea/
+*.swp
+
+# Local environment
+.env
+.env.*
+!.env.example
