@@ -24,6 +24,10 @@ Go and [Wails v3](https://v3.wails.io), with a React + TypeScript interface in t
 
 The decisions behind it: [stack and platforms (#2)](https://github.com/sawtooth-works/fluemail/issues/2), [how accounts connect to providers (#3)](https://github.com/sawtooth-works/fluemail/issues/3) and [OAuth registration (#4)](https://github.com/sawtooth-works/fluemail/issues/4).
 
+## Development
+
+The desktop app lives in [`apps/desktop`](apps/desktop). Its README explains how to set up, run, build and lint it.
+
 ## Contributing
 
 Issues and pull requests are welcome. Before starting a task from an epic, comment on it so work is not duplicated. A contributing guide is on its way ([#13](https://github.com/sawtooth-works/fluemail/issues/13)).
