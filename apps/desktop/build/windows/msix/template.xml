@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<MsixPackagingToolTemplate
+    xmlns="http://schemas.microsoft.com/msix/packaging/msixpackagingtool/template/2022">
+    <Settings
+        AllowTelemetry="false"
+        ApplyACLsToPackageFiles="true"
+        GenerateCommandLineFile="true"
+        AllowPromptForPassword="false">
+    </Settings>
+    <Installer
+        Path="fluemail.exe"
+        Arguments=""
+        InstallLocation="C:\Program Files\Sawtooth Works\Fluemail">
+    </Installer>
+    <PackageInformation
+        PackageName="Fluemail"
+        PackageDisplayName="Fluemail"
+        PublisherName="CN=Sawtooth Works"
+        PublisherDisplayName="Sawtooth Works"
+        Version="0.1.0.0"
+        PackageDescription="Open source desktop e-mail client">
+        <Capabilities>
+            <Capability Name="runFullTrust" />
+            
+        </Capabilities>
+        <Applications>
+            <Application
+                Id="io.github.sawtooth-works.fluemail"
+                Description="Open source desktop e-mail client"
+                DisplayName="Fluemail"
+                ExecutableName="fluemail.exe"
+                EntryPoint="Windows.FullTrustApplication">
+                
+            </Application>
+        </Applications>
+        <Resources>
+            <Resource Language="en-us" />
+        </Resources>
+        <Dependencies>
+            <TargetDeviceFamily Name="Windows.Desktop" MinVersion="10.0.17763.0" MaxVersionTested="10.0.19041.0" />
+        </Dependencies>
+        <Properties>
+            <Framework>false</Framework>
+            <DisplayName>Fluemail</DisplayName>
+            <PublisherDisplayName>Sawtooth Works</PublisherDisplayName>
+            <Description>Open source desktop e-mail client</Description>
+            <Logo>Assets\AppIcon.png</Logo>
+        </Properties>
+    </PackageInformation>
+    <SaveLocation PackagePath="fluemail.msix" />
+    <PackageIntegrity>
+        <CertificatePath></CertificatePath>
+    </PackageIntegrity>
+</MsixPackagingToolTemplate>
